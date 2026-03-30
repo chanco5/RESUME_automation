@@ -1,0 +1,6 @@
+{
+  "Name": "resume_automation project",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
